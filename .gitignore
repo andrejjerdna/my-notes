@@ -1,0 +1,12 @@
+# Состояние рабочего пространства Obsidian (индивидуально для каждого устройства)
+.obsidian/workspace.json
+.obsidian/workspace
+
+# Служебный мусор
+.trash/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Кэш Obsidian
+.obsidian/cache
